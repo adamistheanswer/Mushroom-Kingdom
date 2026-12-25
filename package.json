@@ -38,7 +38,7 @@
       "cross-env": "^10.1.0",
       "nodemon": "^3.1.14",
       "prettier": "^3.9.6",
-      "vite": "^8.2.2",
+      "vite": "^8.2.6",
       "vite-plugin-node-polyfills": "^0.28.0"
    },
    "engines": {
